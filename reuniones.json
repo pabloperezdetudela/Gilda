@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "fecha": "05/11/2025",
+        "hora": "15:30",
+        "asunto": "reunión de administración interna",
+        "creador": "Sistema",
+        "fecha_creacion": "05/11/2025 14:35"
+    },
+    {
+        "id": 2,
+        "fecha": "06/11/2025",
+        "hora": "10:00",
+        "asunto": "revisión de módulo de operaciones",
+        "creador": "Sistema",
+        "fecha_creacion": "05/11/2025 14:35"
+    },
+    {
+        "id": 3,
+        "fecha": "06/11/2025",
+        "hora": "13:00",
+        "asunto": "reagendamiento de PMO de licencias de conducir",
+        "creador": "Sistema",
+        "fecha_creacion": "05/11/2025 14:35"
+    },
+    {
+        "id": 4,
+        "fecha": "07/11/2025",
+        "hora": "11:00",
+        "asunto": "fijar del viernes a las 11 am paseo municipalidad de valparaiso",
+        "creador": "kaysersozes",
+        "fecha_creacion": "05/11/2025 14:54"
+    },
+    {
+        "id": 5,
+        "fecha": "11/12/2025",
+        "hora": "15:00",
+        "asunto": "hoy a las 15.30",
+        "creador": "kaysersozes",
+        "fecha_creacion": "11/12/2025 14:44"
+    }
+]
