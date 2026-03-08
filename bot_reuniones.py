@@ -746,6 +746,32 @@ async def on_message(message):
                 """
                 await message.channel.send(ayuda_recordatorios)
         
+        # Saludos en español
+        elif (contenido_lower.startswith('hola') or contenido_lower.startswith('buenas') or
+              'buenos días' in contenido_lower or 'buenos dias' in contenido_lower or
+              'buenas tardes' in contenido_lower or 'buenas noches' in contenido_lower or
+              contenido_lower.strip() in ('hola', 'hey', 'saludos', 'ey')):
+
+            hora_actual = datetime.now().hour
+            if 6 <= hora_actual < 12:
+                saludo = "¡Buenos días"
+            elif 12 <= hora_actual < 20:
+                saludo = "¡Buenas tardes"
+            else:
+                saludo = "¡Buenas noches"
+
+            embed = discord.Embed(
+                title=f"{saludo}, {message.author.display_name}! 👋",
+                description="Soy Myriam, tu asistente de reuniones. ¿En qué puedo ayudarte hoy?",
+                color=discord.Color.green()
+            )
+            embed.add_field(
+                name="💡 Tip rápido",
+                value="Escribe `@bot ayuda` para ver todos los comandos disponibles.",
+                inline=False
+            )
+            await message.channel.send(embed=embed)
+
         # Mensaje de ayuda si no entiende el comando
         else:
             ayuda = """
